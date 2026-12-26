@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>NEON DUEL</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="game"></canvas>
+<div id="damage"></div>
+<div id="crosshair"><i></i></div>
+<div id="hud">
+ <div class="player-card"><div class="portrait cyan">V</div><div><div class="hero-name">VANGUARD</div><div class="health"><div id="pHealth"></div></div></div></div>
+ <div id="score"><span id="pScore">0</span><b>DUEL</b><span id="eScore">0</span></div>
+ <div class="enemy-card"><div><div class="hero-name">RONIN</div><div class="health enemy"><div id="eHealth"></div></div></div><div class="portrait red">R</div></div>
+</div>
+<div id="status"></div>
+<div id="ult"><span>ULTIMATE</span><div><i id="ultFill"></i></div></div>
+<div id="abilities"><div class="ability" id="a1"><kbd>Q</kbd><b>BLINK</b></div><div class="ability" id="a2"><kbd>E</kbd><b>SHIELD</b></div><div class="ability" id="a3"><kbd>R</kbd><b>RAIL</b></div></div>
+<div id="start"><div class="brand"><small>SECTOR 07 // LIVE</small><h1>NEON<br><em>DUEL</em></h1><p>FIRST TO 3 ELIMINATIONS</p><button id="play">ENTER ARENA</button></div></div>
+<div id="result"><h2 id="resultTitle"></h2><button id="again">REMATCH</button></div>
+<div id="touch"><div id="stick"><i></i></div><button id="shootBtn">●</button><button id="blinkBtn">Q</button></div>
+<script type="module" src="game.js"></script>
+</body></html>
